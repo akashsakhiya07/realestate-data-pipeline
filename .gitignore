@@ -1,0 +1,11 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Local data (staging outputs)
+data/staging/
+
+# OS files
+.DS_Store
+Thumbs.db

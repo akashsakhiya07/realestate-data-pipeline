@@ -1,0 +1,4 @@
+config_id,enabled,source,city,state,zip,min_price,max_price,min_beds,for_sale,for_rent,last_n_days,notes
+sea-for-sale,true,redfin,Seattle,WA,,450000,1200000,3,true,false,7,Seattle 3+ bed homes last week
+oakland-condos,true,redfin,Oakland,CA,,300000,850000,2,true,false,14,Oakland condos and townhomes
+94110-rentals,true,redfin,,,94110,2500,5500,1,false,true,10,SF rentals in 94110
